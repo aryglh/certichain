@@ -1,0 +1,37 @@
+[
+  {
+    "id": "CC-01",
+    "judul": "Arti tercatat di blockchain",
+    "isi": "Tercatat berarti hash dokumen sertifikat sudah disimpan di Solana dan dokumen tidak berubah sejak dicatat. Itu belum membuktikan isi sertifikatnya benar."
+  },
+  {
+    "id": "CC-02",
+    "judul": "Penerbit resmi",
+    "isi": "Hanya wallet Admin Kampus yang terdaftar yang dianggap penerbit resmi. Pencatat dengan wallet lain harus dicek ulang ke kampus."
+  },
+  {
+    "id": "CC-03",
+    "judul": "Cara verifikasi",
+    "isi": "Masukkan kode sertifikat (misalnya CC-2026-XXXX) atau hash dokumen di halaman Verifikasi, lalu klik Cek. Halaman publik tidak butuh wallet."
+  },
+  {
+    "id": "CC-04",
+    "judul": "File diedit",
+    "isi": "Kalau file diedit sedikit saja, hash berubah dan sistem menyatakan sertifikat tidak tercatat. Minta file asli dari pemilik sertifikat."
+  },
+  {
+    "id": "CC-05",
+    "judul": "Sertifikat dicabut",
+    "isi": "Sertifikat yang dicabut ditandai oleh kampus dan wajib diverifikasi ulang ke bagian akademik."
+  },
+  {
+    "id": "CC-06",
+    "judul": "Aturan keputusan",
+    "isi": "Sistem hanya memberi indikasi. Sengketa keaslian diputuskan oleh bagian akademik kampus, bukan oleh AI."
+  },
+  {
+    "id": "CC-07",
+    "judul": "Data pribadi",
+    "isi": "Jangan mengirim data pribadi ke chatbot. Chatbot tidak melihat file sertifikat dan tidak menyimpan percakapan."
+  }
+]

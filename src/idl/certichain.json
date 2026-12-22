@@ -1,0 +1,44 @@
+{
+  "address": "11111111111111111111111111111111",
+  "metadata": {
+    "name": "certichain",
+    "version": "0.1.0",
+    "spec": "0.1.0",
+    "description": "Devnet certificate proof registry"
+  },
+  "instructions": [
+    {
+      "name": "simpanBukti",
+      "discriminator": [243, 159, 29, 55, 154, 49, 216, 109],
+      "accounts": [
+        {
+          "name": "bukti",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              { "kind": "const", "value": [98, 117, 107, 116, 105] },
+              { "kind": "arg", "path": "hash" }
+            ]
+          }
+        },
+        { "name": "pencatat", "writable": true, "signer": true },
+        { "name": "systemProgram", "address": "11111111111111111111111111111111" }
+      ],
+      "args": [{ "name": "hash", "type": { "array": ["u8", 32] } }]
+    }
+  ],
+  "accounts": [{ "name": "bukti", "discriminator": [248, 189, 153, 95, 208, 212, 54, 188] }],
+  "types": [
+    {
+      "name": "bukti",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          { "name": "pencatat", "type": "pubkey" },
+          { "name": "hash", "type": { "array": ["u8", 32] } },
+          { "name": "waktu", "type": "i64" }
+        ]
+      }
+    }
+  ]
+}
